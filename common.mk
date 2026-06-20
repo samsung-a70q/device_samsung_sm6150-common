@@ -257,7 +257,7 @@ $(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/s
 
 # LiveDisplay
 PRODUCT_PACKAGES += \
-    vendor.lineage.livedisplay@2.0-service.samsung-sm6150
+    vendor.lineage.livedisplay-service.samsung-sm6150
 
 # Media
 PRODUCT_COPY_FILES += \
@@ -426,7 +426,7 @@ PRODUCT_PACKAGES += \
 
 # Touch
 PRODUCT_PACKAGES += \
-    vendor.lineage.touch@1.0-service.sm6150
+    vendor.lineage.touch-service.sm6150
 
 # USB
 PRODUCT_PACKAGES += \
