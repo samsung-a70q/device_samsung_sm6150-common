@@ -5,4 +5,5 @@
 
 hidl_package_root {
     name: "vendor.samsung.hardware.security.widevine.keyprov",
+    use_current: true,
 }
