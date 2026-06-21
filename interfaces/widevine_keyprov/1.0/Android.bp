@@ -1,0 +1,16 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+hidl_interface {
+    name: "vendor.samsung.hardware.security.widevine.keyprov@1.0",
+    root: "vendor.samsung.hardware.security.widevine.keyprov",
+    srcs: [
+        "ISehWidevineKeyProvisioning.hal",
+    ],
+    interfaces: [
+        "android.hidl.base@1.0",
+    ],
+    gen_java: false,
+}

@@ -1,0 +1,3 @@
+package vendor.samsung.hardware.security.widevine.keyprov@1.0;
+
+interface ISehWidevineKeyProvisioning {};
