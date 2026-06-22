@@ -37,6 +37,16 @@ PRODUCT_ENFORCE_RRO_TARGETS := \
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
+# Shared libs the A16 vendor namespace no longer provides, vendored so the
+# prebuilt blobs that NEED them can link:
+# - libcrypto_shim: provides the BoringSSL CBS_* symbols removed upstream;
+#   the widevine blobs (libwvhidl/libwvdrmengine) are patchelf'd to NEED it.
+# - libprocessgroup (vendor variant): NEEDED by libgps.utils.so (loc_launcher);
+#   not auto-installed because the GPS blobs are plain PRODUCT_COPY_FILES.
+PRODUCT_COPY_FILES += \
+    vendor/samsung/sm6150-common/proprietary/vendor/lib/libcrypto_shim.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcrypto_shim.so \
+    vendor/samsung/sm6150-common/proprietary/vendor/lib64/libprocessgroup.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprocessgroup.so
+
 # Permissions
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.audio.low_latency.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.low_latency.xml \
