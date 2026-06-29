@@ -25,3 +25,5 @@ allow hal_power_default property_socket:sock_file write;
 unix_socket_connect(hal_power_default, property, init)
 get_prop(hal_power_default, vendor_mpctl_prop)
 set_prop(hal_power_default, vendor_power_prop)
+
+allow hal_power_default hal_miscpower_hwservice:hwservice_manager { find add };
