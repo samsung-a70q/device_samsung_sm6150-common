@@ -64,7 +64,7 @@ BOARD_KERNEL_CMDLINE += androidboot.boot_devices=soc/1d84000.ufshc
 # (FOD/UDFPS mask -> HBM). Without it, is_aosp stays false and optical fingerprint
 # captures are unlit -> every frame INSUFFICIENT, enrollment never completes.
 BOARD_KERNEL_CMDLINE += android.is_aosp=1
-BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
+#BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
 BOARD_KERNEL_BASE := 0x00000000
 BOARD_KERNEL_PAGESIZE := 4096
 BOARD_KERNEL_OFFSET      := 0x00008000
